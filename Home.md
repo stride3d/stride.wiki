@@ -1,3 +1,6 @@
+> [!WARNING]
+> Content was moved here https://doc.stride3d.net/latest/en/community-resources/index.html. Wiki can be removed.
+
 Welcome to the Stride wiki!
 
 **Need help with Stride??** 
